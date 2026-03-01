@@ -1,0 +1,20 @@
+{
+    "interval": {
+        "weeks": 0,
+        "days": 0,
+        "hours": 0,
+        "minutes": 0,
+        "seconds": 10
+    },
+    "api-url": "https://dummyjson.com/products",
+    "timeout": 10,
+    "email": {
+        "To": "hazemkesba@gmail.com",
+        "From": "hazemkesba@gmail.com",
+        "Subject": "Low Stock"
+    },
+    "enable-airtable": true,
+    "enable-gmail": true,
+    "retries-count": 3,
+    "retry-interval": 2
+}
